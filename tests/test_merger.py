@@ -27,4 +27,4 @@ def test_empty_override():
     assert merge_configs(base, {}) == {"x": 1}
 
 def test_empty_base():
-    assert merge_configs({}, {"x": 1}) == {"x": 1} 
+    assert merge_configs({}, {"x": 1}) == {"x": 1}
